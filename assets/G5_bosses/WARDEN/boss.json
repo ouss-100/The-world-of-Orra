@@ -1,0 +1,34 @@
+{
+  "id": "WARDEN",
+  "group": "G5",
+  "name": "The Warden",
+  "chapter": "VII (final boss)",
+  "role": "Ancient intelligence maintaining the echo network; believes repetition is continuity and change is loss",
+  "phases": [
+    "1: The Repeating World (copies Mira's moves)",
+    "2: The Broken Laws (gravity, mirrors, platforms)",
+    "3: The Memory Storm (multiple shades)",
+    "4: The Final Synchronization (unstable, glitching)"
+  ],
+  "stats": {
+    "stagger_bars": 6,
+    "attack": 20,
+    "copies_last_combo": true
+  },
+  "rule": "Mira's cyan shadow still solves the arena puzzles; only her weapons hurt the Warden",
+  "voice": "Cold, logical",
+  "files": [
+    "G5_bosses/WARDEN/G5_WARDEN_ref.png",
+    "G5_bosses/WARDEN/G5_WARDEN_ref_sheet.png",
+    "G5_bosses/WARDEN/frames/G5_WARDEN_extended.png",
+    "G5_bosses/WARDEN/frames/G5_WARDEN_front.png",
+    "G5_bosses/WARDEN/frames/G5_WARDEN_glitch.png",
+    "G5_bosses/WARDEN/frames_2x/G5_WARDEN_extended.png",
+    "G5_bosses/WARDEN/frames_2x/G5_WARDEN_front.png",
+    "G5_bosses/WARDEN/frames_2x/G5_WARDEN_glitch.png"
+  ],
+  "status": {
+    "state": "completed",
+    "animations_generated": false
+  }
+}

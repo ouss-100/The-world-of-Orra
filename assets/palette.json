@@ -1,0 +1,43 @@
+{
+  "title": "Echoes of the Void — Master Palette & Colour Language",
+  "source": "docs/echoes_of_the_void_character_prompts.md",
+  "global_palette": {
+    "deep_indigo": "#1B1646",
+    "midnight_blue": "#0F1F4D",
+    "pale_cyan": "#8FE9FF",
+    "violet": "#7A5CFF",
+    "cream": "#F2E8D5",
+    "muted_blue": "#3B5C8F",
+    "warm_leather_brown": "#6B4A32",
+    "muted_gold": "#D9B35B"
+  },
+  "colour_language_rules": {
+    "mira_echo": {
+      "colour": "#8FE9FF",
+      "opacity": 0.55,
+      "outline": "bright cyan",
+      "notes": "Puzzle-only ability; cannot attack enemies and enemies cannot target or hurt it."
+    },
+    "enemy_echoes": {
+      "gradient_start": "#B45CFF",
+      "gradient_end": "#FFB454",
+      "forbidden": ["#8FE9FF"],
+      "notes": "Hollow Echoes, Shades, Static Bearers, Lensers, Weights, and The Understudy always use violet-amber, never cyan."
+    },
+    "friendly_characters": {
+      "accents": ["#F2E8D5", "#D9B35B", "#6B4A32"],
+      "notes": "Warm cream, muted gold, and leather tones against the cool world."
+    },
+    "interactive_puzzle_objects": {
+      "states": ["inactive", "active", "blocked", "timed", "echo_operated"]
+    }
+  },
+  "output_specs": {
+    "fps_animation": 12,
+    "fps_game": 60,
+    "sprite_frame_px": 256,
+    "sprite_frame_2x_px": 512,
+    "boss_frame_px": 512,
+    "boss_frame_2x_px": 1024
+  }
+}

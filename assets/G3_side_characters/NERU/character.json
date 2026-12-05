@@ -1,0 +1,72 @@
+{
+  "id": "NERU",
+  "group": "G3",
+  "name": "Neru",
+  "role": "Keeper of the Suspended Archives; last complete Maker echo; gives Hourglass Gauntlets in Chapter VI",
+  "age_and_build": "Looks about 70, small, upright",
+  "stats": {
+    "combatant": false,
+    "can_be_hit": false,
+    "walk_speed_tiles_per_s": 2.0
+  },
+  "props": [
+    "Kettle and teacup",
+    "Brass key",
+    "Archive ledger"
+  ],
+  "animations_12fps": [
+    {
+      "state": "pour_tea",
+      "frames": 12
+    },
+    {
+      "state": "pass_light_gate",
+      "frames": 8
+    },
+    {
+      "state": "offer_gauntlets",
+      "frames": 8
+    },
+    {
+      "state": "nod",
+      "frames": 6
+    },
+    {
+      "state": "drink_tea",
+      "frames": 10
+    }
+  ],
+  "files": [
+    "G3_side_characters/NERU/G3_NERU_anim_strip.png",
+    "G3_side_characters/NERU/G3_NERU_anim_strip_sheet.png",
+    "G3_side_characters/NERU/G3_NERU_ref.png",
+    "G3_side_characters/NERU/G3_NERU_ref_sheet.png",
+    "G3_side_characters/NERU/frames/G3_NERU_anim_01.png",
+    "G3_side_characters/NERU/frames/G3_NERU_anim_02.png",
+    "G3_side_characters/NERU/frames/G3_NERU_anim_03.png",
+    "G3_side_characters/NERU/frames/G3_NERU_anim_04.png",
+    "G3_side_characters/NERU/frames/G3_NERU_anim_05.png",
+    "G3_side_characters/NERU/frames/G3_NERU_anim_06.png",
+    "G3_side_characters/NERU/frames/G3_NERU_anim_07.png",
+    "G3_side_characters/NERU/frames/G3_NERU_anim_08.png",
+    "G3_side_characters/NERU/frames/G3_NERU_back.png",
+    "G3_side_characters/NERU/frames/G3_NERU_front.png",
+    "G3_side_characters/NERU/frames/G3_NERU_side.png",
+    "G3_side_characters/NERU/frames_2x/G3_NERU_anim_01.png",
+    "G3_side_characters/NERU/frames_2x/G3_NERU_anim_02.png",
+    "G3_side_characters/NERU/frames_2x/G3_NERU_anim_03.png",
+    "G3_side_characters/NERU/frames_2x/G3_NERU_anim_04.png",
+    "G3_side_characters/NERU/frames_2x/G3_NERU_anim_05.png",
+    "G3_side_characters/NERU/frames_2x/G3_NERU_anim_06.png",
+    "G3_side_characters/NERU/frames_2x/G3_NERU_anim_07.png",
+    "G3_side_characters/NERU/frames_2x/G3_NERU_anim_08.png",
+    "G3_side_characters/NERU/frames_2x/G3_NERU_back.png",
+    "G3_side_characters/NERU/frames_2x/G3_NERU_front.png",
+    "G3_side_characters/NERU/frames_2x/G3_NERU_side.png"
+  ],
+  "status": {
+    "state": "completed",
+    "animations_generated": true,
+    "notes": "All prompts (3.3a, 3.3b) complete. Note: pose 8 pale-cyan light beam vertically feathered at top and outer edges for clean transparent compositing."
+  }
+}

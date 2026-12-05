@@ -1,0 +1,23 @@
+{
+  "id": "SKIFF",
+  "group": "G3",
+  "name": "Last Resort (Kesh's Sky-Skiff, 3.2b)",
+  "role": "Kesh Odrin's battered wooden sky-skiff with patched cream sails, ship's wheel, cyan gravity-thread cables, and faded red stripe",
+  "stats": {
+    "top_speed_tiles_per_s": 12.0
+  },
+  "files": [
+    "G3_side_characters/SKIFF/G3_SKIFF_last_resort_ref.png",
+    "G3_side_characters/SKIFF/G3_SKIFF_last_resort_ref_sheet.png",
+    "G3_side_characters/SKIFF/frames/G3_SKIFF_side.png",
+    "G3_side_characters/SKIFF/frames/G3_SKIFF_three_quarter.png",
+    "G3_side_characters/SKIFF/frames/G3_SKIFF_top.png",
+    "G3_side_characters/SKIFF/frames_2x/G3_SKIFF_side.png",
+    "G3_side_characters/SKIFF/frames_2x/G3_SKIFF_three_quarter.png",
+    "G3_side_characters/SKIFF/frames_2x/G3_SKIFF_top.png"
+  ],
+  "status": {
+    "state": "completed",
+    "animations_generated": false
+  }
+}

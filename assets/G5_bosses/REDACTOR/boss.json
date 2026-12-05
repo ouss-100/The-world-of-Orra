@@ -1,0 +1,35 @@
+{
+  "id": "REDACTOR",
+  "group": "G5",
+  "name": "The Redactor / Aven",
+  "chapter": "III and VI",
+  "role": "Archive eraser that deleted the records of the Hollowing; reborn in Chapter VI as Aven",
+  "phases": [
+    "1: Scan beams",
+    "2: Deleting platforms",
+    "3: Reversed erase pulse"
+  ],
+  "stats": {
+    "ch6_stagger_bars": 4,
+    "attack": 16
+  },
+  "attacks": [
+    "Scan sweep",
+    "Platform deletion",
+    "Erase pulse"
+  ],
+  "files": [
+    "G5_bosses/REDACTOR/G5_REDACTOR_ref.png",
+    "G5_bosses/REDACTOR/G5_REDACTOR_ref_sheet.png",
+    "G5_bosses/REDACTOR/frames/G5_REDACTOR_aven.png",
+    "G5_bosses/REDACTOR/frames/G5_REDACTOR_closed.png",
+    "G5_bosses/REDACTOR/frames/G5_REDACTOR_unfolded.png",
+    "G5_bosses/REDACTOR/frames_2x/G5_REDACTOR_aven.png",
+    "G5_bosses/REDACTOR/frames_2x/G5_REDACTOR_closed.png",
+    "G5_bosses/REDACTOR/frames_2x/G5_REDACTOR_unfolded.png"
+  ],
+  "status": {
+    "state": "completed",
+    "animations_generated": false
+  }
+}

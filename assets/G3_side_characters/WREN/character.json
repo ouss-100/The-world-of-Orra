@@ -1,0 +1,42 @@
+{
+  "id": "WREN",
+  "group": "G3",
+  "name": "Wren",
+  "role": "Fifteen-year-old gardener trapped in the Gravity Gardens (Tavi's sister)",
+  "stats": {
+    "combatant": false,
+    "walk_speed_tiles_per_s": 3.5
+  },
+  "animations_12fps": [
+    {
+      "state": "idle",
+      "frames": 8
+    },
+    {
+      "state": "pick_moss",
+      "frames": 8
+    },
+    {
+      "state": "wave_help",
+      "frames": 8
+    },
+    {
+      "state": "hug_tavi",
+      "frames": 8
+    }
+  ],
+  "files": [
+    "G3_side_characters/WREN/G3_WREN_ref.png",
+    "G3_side_characters/WREN/G3_WREN_ref_sheet.png",
+    "G3_side_characters/WREN/frames/G3_WREN_back.png",
+    "G3_side_characters/WREN/frames/G3_WREN_front.png",
+    "G3_side_characters/WREN/frames/G3_WREN_side.png",
+    "G3_side_characters/WREN/frames_2x/G3_WREN_back.png",
+    "G3_side_characters/WREN/frames_2x/G3_WREN_front.png",
+    "G3_side_characters/WREN/frames_2x/G3_WREN_side.png"
+  ],
+  "status": {
+    "state": "completed",
+    "animations_generated": false
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "LUMEN",
+  "group": "G5",
+  "name": "Lumen, the Prism Regent / Lumen's Shade",
+  "chapter": "II (boss), V (mini-boss)",
+  "role": "Mirrored Halls guardian that mistakes every visitor for an intruder from the Hollowing",
+  "phases": [
+    "1: Mirror beams",
+    "2: Shards",
+    "3: Split reflection"
+  ],
+  "stats": {
+    "type": "puzzle boss",
+    "shade_health": 70,
+    "shade_attack": 12,
+    "shade_duel": "20-second symmetry duel"
+  },
+  "attacks": [
+    "Beam",
+    "Shard rain",
+    "Reflection split"
+  ],
+  "voice": "Loud, formal",
+  "files": [
+    "G5_bosses/LUMEN/G5_LUMEN_ref.png",
+    "G5_bosses/LUMEN/G5_LUMEN_ref_sheet.png",
+    "G5_bosses/LUMEN/frames/G5_LUMEN_back.png",
+    "G5_bosses/LUMEN/frames/G5_LUMEN_front.png",
+    "G5_bosses/LUMEN/frames/G5_LUMEN_shade.png",
+    "G5_bosses/LUMEN/frames/G5_LUMEN_side.png",
+    "G5_bosses/LUMEN/frames_2x/G5_LUMEN_back.png",
+    "G5_bosses/LUMEN/frames_2x/G5_LUMEN_front.png",
+    "G5_bosses/LUMEN/frames_2x/G5_LUMEN_shade.png",
+    "G5_bosses/LUMEN/frames_2x/G5_LUMEN_side.png"
+  ],
+  "status": {
+    "state": "completed",
+    "animations_generated": false
+  }
+}

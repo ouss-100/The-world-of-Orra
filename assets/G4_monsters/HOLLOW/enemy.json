@@ -1,0 +1,73 @@
+{
+  "id": "HOLLOW",
+  "group": "G4",
+  "name": "Hollow Echo",
+  "appears": "Chapter IV onward, most common enemy",
+  "outline_colour": "#B45CFF to #FFB454 (never cyan)",
+  "stats": {
+    "health": 30,
+    "attack": 10,
+    "speed_tiles_per_s": 2.5,
+    "telegraph_frames_60fps": 20
+  },
+  "attacks": [
+    "Lunge (16 frame windup)",
+    "Two-hit swipe"
+  ],
+  "counter": "Any weapon; dodge the telegraph",
+  "animations_12fps": [
+    {
+      "state": "walk_loop",
+      "frames": 8
+    },
+    {
+      "state": "telegraph",
+      "frames": 6
+    },
+    {
+      "state": "lunge",
+      "frames": 6
+    },
+    {
+      "state": "hurt",
+      "frames": 4
+    },
+    {
+      "state": "death",
+      "frames": 8
+    }
+  ],
+  "files": [
+    "G4_monsters/HOLLOW/G4_HOLLOW_anim_strip.png",
+    "G4_monsters/HOLLOW/G4_HOLLOW_anim_strip_sheet.png",
+    "G4_monsters/HOLLOW/G4_HOLLOW_ref.png",
+    "G4_monsters/HOLLOW/G4_HOLLOW_ref_sheet.png",
+    "G4_monsters/HOLLOW/frames/G4_HOLLOW_anim_01.png",
+    "G4_monsters/HOLLOW/frames/G4_HOLLOW_anim_02.png",
+    "G4_monsters/HOLLOW/frames/G4_HOLLOW_anim_03.png",
+    "G4_monsters/HOLLOW/frames/G4_HOLLOW_anim_04.png",
+    "G4_monsters/HOLLOW/frames/G4_HOLLOW_anim_05.png",
+    "G4_monsters/HOLLOW/frames/G4_HOLLOW_anim_06.png",
+    "G4_monsters/HOLLOW/frames/G4_HOLLOW_anim_07.png",
+    "G4_monsters/HOLLOW/frames/G4_HOLLOW_anim_08.png",
+    "G4_monsters/HOLLOW/frames/G4_HOLLOW_back.png",
+    "G4_monsters/HOLLOW/frames/G4_HOLLOW_front.png",
+    "G4_monsters/HOLLOW/frames/G4_HOLLOW_side.png",
+    "G4_monsters/HOLLOW/frames_2x/G4_HOLLOW_anim_01.png",
+    "G4_monsters/HOLLOW/frames_2x/G4_HOLLOW_anim_02.png",
+    "G4_monsters/HOLLOW/frames_2x/G4_HOLLOW_anim_03.png",
+    "G4_monsters/HOLLOW/frames_2x/G4_HOLLOW_anim_04.png",
+    "G4_monsters/HOLLOW/frames_2x/G4_HOLLOW_anim_05.png",
+    "G4_monsters/HOLLOW/frames_2x/G4_HOLLOW_anim_06.png",
+    "G4_monsters/HOLLOW/frames_2x/G4_HOLLOW_anim_07.png",
+    "G4_monsters/HOLLOW/frames_2x/G4_HOLLOW_anim_08.png",
+    "G4_monsters/HOLLOW/frames_2x/G4_HOLLOW_back.png",
+    "G4_monsters/HOLLOW/frames_2x/G4_HOLLOW_front.png",
+    "G4_monsters/HOLLOW/frames_2x/G4_HOLLOW_side.png"
+  ],
+  "status": {
+    "state": "completed",
+    "animations_generated": true,
+    "notes": "All prompts (4.1a, 4.1b) complete; strictly violet-amber palette (#B45CFF to #FFB454) with zero cyan. Note: 4.1b poses were generated facing right and mirrored horizontally to face left per prompt specification."
+  }
+}

@@ -1,0 +1,397 @@
+{
+  "id": "MIRA",
+  "group": "G1",
+  "name": "Mira Solenne",
+  "role": "Playable hero, apprentice cartographer, 19 years old",
+  "personality_in_motion": "Curious and observant while solving puzzles; decisive and sharp in jumps, dodges and strikes",
+  "silhouette": "Agile, athletic build, short hooded cloak that flows behind her, cross-body map satchel",
+  "key_feature": "Luminous cyan wrist device (the Loom), worn on her left wrist",
+  "costume_states": {
+    "A_Traveler": {
+      "chapters": "I-III",
+      "visual_change": "Clean cloak, intact wrist device, no weapon"
+    },
+    "B_Revived": {
+      "chapters": "IV-VII",
+      "visual_change": "Cloak edge singed, wrist device repaired with thin brass seams and a faint cyan hairline crack-glow, a small satchel patch from Lyra, subtle violet-cyan dust on boots"
+    },
+    "C_Sword_bearer": {
+      "chapters": "VII",
+      "visual_change": "Same as B plus the Meridian Sword's wick-cord hilt visible on her back sheath"
+    }
+  },
+  "skills_and_abilities": [
+    {
+      "name": "Precision movement",
+      "description": "Run, jump, variable jump height, air control, controlled landing"
+    },
+    {
+      "name": "Echo (core, always available)",
+      "description": "Record up to 6 seconds of movement and interactions, then a pale-cyan shadow replays it exactly. Cannot attack enemies and enemies cannot attack it; solves puzzles only"
+    },
+    {
+      "name": "Gravity wells",
+      "description": "Flip gravity inside marked zones"
+    },
+    {
+      "name": "Momentum transfer",
+      "description": "Keep or redirect speed from launch surfaces and moving platforms"
+    },
+    {
+      "name": "Light reflection",
+      "description": "Rotate mirrors to open gates and reveal routes"
+    },
+    {
+      "name": "Combat toolkit (from Chapter IV)",
+      "description": "Light attack, Heavy attack, Dodge (short invulnerable step), Parry (tight window, counter), Weapon swap"
+    }
+  ],
+  "stats": {
+    "chapters_I_to_III": {
+      "health": "3 hits (hazards)",
+      "move_speed_tiles_per_s": 6.0,
+      "jump_height_tiles": 3.2,
+      "dodge_distance": null,
+      "parry_window_frames": null,
+      "echo_record_time_s": 6,
+      "input_buffer_frames": 8,
+      "attack": null
+    },
+    "chapters_IV_to_VII": {
+      "health": 100,
+      "move_speed_tiles_per_s": 6.0,
+      "jump_height_tiles": 3.2,
+      "dodge_distance_tiles": 2.0,
+      "dodge_invulnerable_frames": 12,
+      "parry_window_frames": 8,
+      "echo_record_time_s": 6,
+      "input_buffer_frames": 8,
+      "attack": "set by weapon"
+    }
+  },
+  "weapons_by_chapter": {
+    "I-III": [],
+    "IV": [
+      "KNIFE"
+    ],
+    "V": [
+      "SPEAR",
+      "CHAKRAM"
+    ],
+    "VI": [
+      "GAUNTLETS"
+    ],
+    "VII": [
+      "MERIDIAN"
+    ]
+  },
+  "animations_12fps": [
+    {
+      "state": "idle",
+      "frames": 8,
+      "description": "Gentle breathing, cloak sways, thumb checks satchel strap"
+    },
+    {
+      "state": "idle_observing",
+      "frames": 12,
+      "description": "Head tilts, one finger traces the air, wrist crystal pulses slowly"
+    },
+    {
+      "state": "walk",
+      "frames": 8,
+      "description": "Light, confident step, cloak trailing"
+    },
+    {
+      "state": "run",
+      "frames": 8,
+      "description": "Forward lean, arms pumping, cloak streaming, dust trail"
+    },
+    {
+      "state": "jump_start",
+      "frames": 3,
+      "description": "Crouch"
+    },
+    {
+      "state": "jump_rise",
+      "frames": 2,
+      "description": "Spring"
+    },
+    {
+      "state": "jump_apex",
+      "frames": 2,
+      "description": "Brief tucked pose at apex"
+    },
+    {
+      "state": "jump_fall",
+      "frames": 3,
+      "description": "Arms out when falling"
+    },
+    {
+      "state": "land",
+      "frames": 4,
+      "description": "Knees absorb, cloak drops, small dust ring"
+    },
+    {
+      "state": "gravity_flip",
+      "frames": 6,
+      "description": "Body rotates through a violet shimmer, cloak lifts toward the new down"
+    },
+    {
+      "state": "launch_surface",
+      "frames": 4,
+      "description": "Pad glows, Mira stretched along the launch direction"
+    },
+    {
+      "state": "echo_record",
+      "frames": 10,
+      "description": "Raises left wrist, crystal flares, cyan ring spreads, she stands still while recording starts"
+    },
+    {
+      "state": "echo_replay",
+      "frames": 6,
+      "description": "Wrist flick, cyan afterimage steps out of her shadow"
+    },
+    {
+      "state": "interact",
+      "frames": 6,
+      "description": "Reach, press with palm, glance at the mechanism"
+    },
+    {
+      "state": "rotate_mirror",
+      "frames": 8,
+      "description": "Both hands on the frame, pull, light flash"
+    },
+    {
+      "state": "hurt",
+      "frames": 4,
+      "description": "Flinch back, cloak whip"
+    },
+    {
+      "state": "death_ch3",
+      "frames": 14,
+      "description": "Slow collapse, wrist crystal dims, a cyan wisp rises from her chest"
+    },
+    {
+      "state": "revive_ch4",
+      "frames": 16,
+      "description": "Violet-cyan dust gathers, wrist crystal relights, she rises on one knee, empty hands visible"
+    },
+    {
+      "state": "dodge",
+      "frames": 6,
+      "description": "Low step, cloak snap, faint cyan streak"
+    },
+    {
+      "state": "parry",
+      "frames": 6,
+      "description": "Brace, spark ring on contact, counter-ready pose"
+    },
+    {
+      "state": "weapon_swap",
+      "frames": 6,
+      "description": "Hand sweeps over the satchel strap, new weapon flashes into place"
+    }
+  ],
+  "files": [
+    "G1_mira/MIRA/G1_MIRA_death_revival_sheet.png",
+    "G1_mira/MIRA/G1_MIRA_dodge_parry_strip.png",
+    "G1_mira/MIRA/G1_MIRA_dodge_parry_strip_sheet.png",
+    "G1_mira/MIRA/G1_MIRA_echo_record_strip.png",
+    "G1_mira/MIRA/G1_MIRA_echo_record_strip_sheet.png",
+    "G1_mira/MIRA/G1_MIRA_interact_strip.png",
+    "G1_mira/MIRA/G1_MIRA_interact_strip_sheet.png",
+    "G1_mira/MIRA/G1_MIRA_jump_strip.png",
+    "G1_mira/MIRA/G1_MIRA_jump_strip_sheet.png",
+    "G1_mira/MIRA/G1_MIRA_ref.png",
+    "G1_mira/MIRA/G1_MIRA_ref_raw.jpg",
+    "G1_mira/MIRA/G1_MIRA_ref_sheet.png",
+    "G1_mira/MIRA/G1_MIRA_run_strip.png",
+    "G1_mira/MIRA/G1_MIRA_run_strip_sheet.png",
+    "G1_mira/MIRA/G1_MIRA_stateB_ref.png",
+    "G1_mira/MIRA/G1_MIRA_stateB_ref_sheet.png",
+    "G1_mira/MIRA/G1_MIRA_stateC_ref.png",
+    "G1_mira/MIRA/G1_MIRA_stateC_ref_sheet.png",
+    "G1_mira/MIRA/G1_MIRA_states_BC.png",
+    "G1_mira/MIRA/G1_MIRA_states_BC_sheet.png",
+    "G1_mira/MIRA/G1_MIRA_turnaround.png",
+    "G1_mira/MIRA/G1_MIRA_turnaround_sheet.png",
+    "G1_mira/MIRA/frames/G1_MIRA_back.png",
+    "G1_mira/MIRA/frames/G1_MIRA_death_01.png",
+    "G1_mira/MIRA/frames/G1_MIRA_death_02.png",
+    "G1_mira/MIRA/frames/G1_MIRA_death_03.png",
+    "G1_mira/MIRA/frames/G1_MIRA_death_04.png",
+    "G1_mira/MIRA/frames/G1_MIRA_death_05.png",
+    "G1_mira/MIRA/frames/G1_MIRA_death_06.png",
+    "G1_mira/MIRA/frames/G1_MIRA_dodge_01.png",
+    "G1_mira/MIRA/frames/G1_MIRA_dodge_02.png",
+    "G1_mira/MIRA/frames/G1_MIRA_dodge_03.png",
+    "G1_mira/MIRA/frames/G1_MIRA_dodge_04.png",
+    "G1_mira/MIRA/frames/G1_MIRA_echo_record_01.png",
+    "G1_mira/MIRA/frames/G1_MIRA_echo_record_02.png",
+    "G1_mira/MIRA/frames/G1_MIRA_echo_record_03.png",
+    "G1_mira/MIRA/frames/G1_MIRA_echo_record_04.png",
+    "G1_mira/MIRA/frames/G1_MIRA_echo_record_05.png",
+    "G1_mira/MIRA/frames/G1_MIRA_echo_record_06.png",
+    "G1_mira/MIRA/frames/G1_MIRA_echo_record_07.png",
+    "G1_mira/MIRA/frames/G1_MIRA_echo_record_08.png",
+    "G1_mira/MIRA/frames/G1_MIRA_expr_calm.png",
+    "G1_mira/MIRA/frames/G1_MIRA_expr_curious.png",
+    "G1_mira/MIRA/frames/G1_MIRA_expr_determined.png",
+    "G1_mira/MIRA/frames/G1_MIRA_expr_relief.png",
+    "G1_mira/MIRA/frames/G1_MIRA_expr_surprised.png",
+    "G1_mira/MIRA/frames/G1_MIRA_expr_worried.png",
+    "G1_mira/MIRA/frames/G1_MIRA_front.png",
+    "G1_mira/MIRA/frames/G1_MIRA_interact_01.png",
+    "G1_mira/MIRA/frames/G1_MIRA_interact_02.png",
+    "G1_mira/MIRA/frames/G1_MIRA_interact_03.png",
+    "G1_mira/MIRA/frames/G1_MIRA_interact_04.png",
+    "G1_mira/MIRA/frames/G1_MIRA_interact_05.png",
+    "G1_mira/MIRA/frames/G1_MIRA_interact_06.png",
+    "G1_mira/MIRA/frames/G1_MIRA_jump_01.png",
+    "G1_mira/MIRA/frames/G1_MIRA_jump_02.png",
+    "G1_mira/MIRA/frames/G1_MIRA_jump_03.png",
+    "G1_mira/MIRA/frames/G1_MIRA_jump_04.png",
+    "G1_mira/MIRA/frames/G1_MIRA_jump_05.png",
+    "G1_mira/MIRA/frames/G1_MIRA_jump_06.png",
+    "G1_mira/MIRA/frames/G1_MIRA_jump_07.png",
+    "G1_mira/MIRA/frames/G1_MIRA_jump_08.png",
+    "G1_mira/MIRA/frames/G1_MIRA_parry_01.png",
+    "G1_mira/MIRA/frames/G1_MIRA_parry_02.png",
+    "G1_mira/MIRA/frames/G1_MIRA_parry_03.png",
+    "G1_mira/MIRA/frames/G1_MIRA_parry_04.png",
+    "G1_mira/MIRA/frames/G1_MIRA_revive_01.png",
+    "G1_mira/MIRA/frames/G1_MIRA_revive_02.png",
+    "G1_mira/MIRA/frames/G1_MIRA_revive_03.png",
+    "G1_mira/MIRA/frames/G1_MIRA_revive_04.png",
+    "G1_mira/MIRA/frames/G1_MIRA_revive_05.png",
+    "G1_mira/MIRA/frames/G1_MIRA_revive_06.png",
+    "G1_mira/MIRA/frames/G1_MIRA_run_01.png",
+    "G1_mira/MIRA/frames/G1_MIRA_run_02.png",
+    "G1_mira/MIRA/frames/G1_MIRA_run_03.png",
+    "G1_mira/MIRA/frames/G1_MIRA_run_04.png",
+    "G1_mira/MIRA/frames/G1_MIRA_run_05.png",
+    "G1_mira/MIRA/frames/G1_MIRA_run_06.png",
+    "G1_mira/MIRA/frames/G1_MIRA_run_07.png",
+    "G1_mira/MIRA/frames/G1_MIRA_run_08.png",
+    "G1_mira/MIRA/frames/G1_MIRA_side.png",
+    "G1_mira/MIRA/frames/G1_MIRA_stateB_back.png",
+    "G1_mira/MIRA/frames/G1_MIRA_stateB_front.png",
+    "G1_mira/MIRA/frames/G1_MIRA_stateB_side.png",
+    "G1_mira/MIRA/frames/G1_MIRA_stateC_front.png",
+    "G1_mira/MIRA/frames/G1_MIRA_three_quarter.png",
+    "G1_mira/MIRA/frames/G1_MIRA_turn_back.png",
+    "G1_mira/MIRA/frames/G1_MIRA_turn_front.png",
+    "G1_mira/MIRA/frames/G1_MIRA_turn_side.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_back.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_death_01.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_death_02.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_death_03.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_death_04.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_death_05.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_death_06.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_dodge_01.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_dodge_02.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_dodge_03.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_dodge_04.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_echo_record_01.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_echo_record_02.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_echo_record_03.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_echo_record_04.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_echo_record_05.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_echo_record_06.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_echo_record_07.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_echo_record_08.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_expr_calm.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_expr_curious.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_expr_determined.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_expr_relief.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_expr_surprised.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_expr_worried.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_front.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_interact_01.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_interact_02.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_interact_03.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_interact_04.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_interact_05.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_interact_06.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_jump_01.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_jump_02.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_jump_03.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_jump_04.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_jump_05.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_jump_06.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_jump_07.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_jump_08.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_parry_01.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_parry_02.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_parry_03.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_parry_04.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_revive_01.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_revive_02.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_revive_03.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_revive_04.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_revive_05.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_revive_06.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_run_01.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_run_02.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_run_03.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_run_04.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_run_05.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_run_06.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_run_07.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_run_08.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_side.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_stateB_back.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_stateB_front.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_stateB_side.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_stateC_front.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_three_quarter.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_turn_back.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_turn_front.png",
+    "G1_mira/MIRA/frames_2x/G1_MIRA_turn_side.png",
+    "G1_mira/MIRA/keyframes/G1_MIRA_death_01.png",
+    "G1_mira/MIRA/keyframes/G1_MIRA_death_02.png",
+    "G1_mira/MIRA/keyframes/G1_MIRA_death_03.png",
+    "G1_mira/MIRA/keyframes/G1_MIRA_death_04.png",
+    "G1_mira/MIRA/keyframes/G1_MIRA_death_05.png",
+    "G1_mira/MIRA/keyframes/G1_MIRA_death_06.png",
+    "G1_mira/MIRA/keyframes/G1_MIRA_revive_01.png",
+    "G1_mira/MIRA/keyframes/G1_MIRA_revive_02.png",
+    "G1_mira/MIRA/keyframes/G1_MIRA_revive_03.png",
+    "G1_mira/MIRA/keyframes/G1_MIRA_revive_04.png",
+    "G1_mira/MIRA/keyframes/G1_MIRA_revive_05.png",
+    "G1_mira/MIRA/keyframes/G1_MIRA_revive_06.png",
+    "G1_mira/MIRA/keyframes_2x/G1_MIRA_death_01.png",
+    "G1_mira/MIRA/keyframes_2x/G1_MIRA_death_02.png",
+    "G1_mira/MIRA/keyframes_2x/G1_MIRA_death_03.png",
+    "G1_mira/MIRA/keyframes_2x/G1_MIRA_death_04.png",
+    "G1_mira/MIRA/keyframes_2x/G1_MIRA_death_05.png",
+    "G1_mira/MIRA/keyframes_2x/G1_MIRA_death_06.png",
+    "G1_mira/MIRA/keyframes_2x/G1_MIRA_revive_01.png",
+    "G1_mira/MIRA/keyframes_2x/G1_MIRA_revive_02.png",
+    "G1_mira/MIRA/keyframes_2x/G1_MIRA_revive_03.png",
+    "G1_mira/MIRA/keyframes_2x/G1_MIRA_revive_04.png",
+    "G1_mira/MIRA/keyframes_2x/G1_MIRA_revive_05.png",
+    "G1_mira/MIRA/keyframes_2x/G1_MIRA_revive_06.png"
+  ],
+  "status": {
+    "state": "completed",
+    "animations_generated": true,
+    "states_covered": [
+      "A_Traveler",
+      "B_Revived",
+      "C_Sword_bearer"
+    ],
+    "generated_sheets": [
+      "State A sheet (1.1)",
+      "Turnaround + 6 Expressions (1.2)",
+      "States B & C sheet (1.3)",
+      "Run Cycle 8 frames (1.4a)",
+      "Jump 8 frames (1.4b)",
+      "Record Echo 8 frames (1.5a)",
+      "Interact Puzzle 6 frames (1.5b)",
+      "State B Dodge 4 + Parry 4 frames (1.6)",
+      "Death 6 + Revival 6 storyboard keyframes (1.7)"
+    ]
+  }
+}

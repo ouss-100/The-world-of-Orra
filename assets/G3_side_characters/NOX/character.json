@@ -1,0 +1,57 @@
+{
+  "id": "NOX",
+  "group": "G3",
+  "name": "Nox",
+  "role": "Small ancient exploration machine that scans mechanisms, translates symbols and reveals hidden rooms",
+  "stats": {
+    "combatant": false,
+    "hover_speed_tiles_per_s": 6.0,
+    "can_be_hit": false
+  },
+  "animations_12fps": [
+    {
+      "state": "idle_bob",
+      "frames": 8
+    },
+    {
+      "state": "scan",
+      "frames": 8
+    },
+    {
+      "state": "excited_spin",
+      "frames": 6
+    },
+    {
+      "state": "sad_dim",
+      "frames": 6
+    },
+    {
+      "state": "fly",
+      "frames": 8
+    }
+  ],
+  "files": [
+    "G3_side_characters/NOX/G3_NOX_ref.png",
+    "G3_side_characters/NOX/G3_NOX_ref_sheet.png",
+    "G3_side_characters/NOX/frames/G3_NOX_back.png",
+    "G3_side_characters/NOX/frames/G3_NOX_eye_curious.png",
+    "G3_side_characters/NOX/frames/G3_NOX_eye_excited.png",
+    "G3_side_characters/NOX/frames/G3_NOX_eye_sad.png",
+    "G3_side_characters/NOX/frames/G3_NOX_eye_scanning.png",
+    "G3_side_characters/NOX/frames/G3_NOX_front.png",
+    "G3_side_characters/NOX/frames/G3_NOX_side.png",
+    "G3_side_characters/NOX/frames/G3_NOX_top.png",
+    "G3_side_characters/NOX/frames_2x/G3_NOX_back.png",
+    "G3_side_characters/NOX/frames_2x/G3_NOX_eye_curious.png",
+    "G3_side_characters/NOX/frames_2x/G3_NOX_eye_excited.png",
+    "G3_side_characters/NOX/frames_2x/G3_NOX_eye_sad.png",
+    "G3_side_characters/NOX/frames_2x/G3_NOX_eye_scanning.png",
+    "G3_side_characters/NOX/frames_2x/G3_NOX_front.png",
+    "G3_side_characters/NOX/frames_2x/G3_NOX_side.png",
+    "G3_side_characters/NOX/frames_2x/G3_NOX_top.png"
+  ],
+  "status": {
+    "state": "completed",
+    "animations_generated": false
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "SHADE",
+  "group": "G4",
+  "name": "Shade",
+  "appears": "Chapter V onward",
+  "outline_colour": "#B45CFF to #FFB454 (never cyan)",
+  "behaviour": "Copies Mira's last 3 seconds",
+  "stats": {
+    "health": 40,
+    "attack": 10,
+    "speed_tiles_per_s": 6.0
+  },
+  "counter": "Break the pattern with a different route",
+  "animations_12fps": [
+    {
+      "state": "mirror_actions",
+      "frames": 8
+    },
+    {
+      "state": "dissolve",
+      "frames": 8
+    }
+  ],
+  "files": [
+    "G4_monsters/SHADE/G4_SHADE_ref.png",
+    "G4_monsters/SHADE/G4_SHADE_ref_sheet.png",
+    "G4_monsters/SHADE/frames/G4_SHADE_back.png",
+    "G4_monsters/SHADE/frames/G4_SHADE_front.png",
+    "G4_monsters/SHADE/frames/G4_SHADE_motion.png",
+    "G4_monsters/SHADE/frames/G4_SHADE_side.png",
+    "G4_monsters/SHADE/frames_2x/G4_SHADE_back.png",
+    "G4_monsters/SHADE/frames_2x/G4_SHADE_front.png",
+    "G4_monsters/SHADE/frames_2x/G4_SHADE_motion.png",
+    "G4_monsters/SHADE/frames_2x/G4_SHADE_side.png"
+  ],
+  "status": {
+    "state": "completed",
+    "animations_generated": false
+  }
+}

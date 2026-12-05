@@ -1,0 +1,79 @@
+{
+  "id": "SPEAR",
+  "group": "G2",
+  "name": "Plumb Spear",
+  "obtained": "Chapter V, from Brannoch in the Gravity Gardens",
+  "design": "About 1.8 m heartwood shaft with fig-wood inlays, leaf-shaped brass head, small plumb weight hanging on a short cyan cord just below the head, leather grip wraps",
+  "role": "Long reach, pulling enemies and objects, aerial slam that interacts with gravity wells",
+  "stats": {
+    "light_dmg": 10,
+    "light_frames_60fps": {
+      "startup": 7,
+      "active": 3,
+      "recovery": 10
+    },
+    "heavy_dmg": 18,
+    "heavy_frames_60fps": {
+      "startup": 12,
+      "active": 4,
+      "recovery": 16
+    },
+    "reach_tiles": 2.5,
+    "speed": "medium"
+  },
+  "combos": [
+    {
+      "name": "Plumb Line",
+      "input": "L, L",
+      "effect": "Two straight thrusts at full reach"
+    },
+    {
+      "name": "Tether Pull",
+      "input": "H",
+      "effect": "Hooks a lighter enemy or object and pulls it to Mira"
+    },
+    {
+      "name": "Plumb Drop",
+      "input": "Aerial H",
+      "effect": "Falling slam with a small shockwave"
+    },
+    {
+      "name": "Gravity Skewer",
+      "input": "L, H (inside a gravity well)",
+      "effect": "Thrust that follows the flipped gravity direction"
+    }
+  ],
+  "files": [
+    "G2_weapons/SPEAR/G2_SPEAR_plumb_drop_tether_strip.png",
+    "G2_weapons/SPEAR/G2_SPEAR_plumb_drop_tether_strip_sheet.png",
+    "G2_weapons/SPEAR/G2_SPEAR_ref.png",
+    "G2_weapons/SPEAR/G2_SPEAR_ref_sheet.png",
+    "G2_weapons/SPEAR/frames/G2_SPEAR_edge.png",
+    "G2_weapons/SPEAR/frames/G2_SPEAR_front.png",
+    "G2_weapons/SPEAR/frames/G2_SPEAR_plumb_drop_tether_01.png",
+    "G2_weapons/SPEAR/frames/G2_SPEAR_plumb_drop_tether_02.png",
+    "G2_weapons/SPEAR/frames/G2_SPEAR_plumb_drop_tether_03.png",
+    "G2_weapons/SPEAR/frames/G2_SPEAR_plumb_drop_tether_04.png",
+    "G2_weapons/SPEAR/frames/G2_SPEAR_plumb_drop_tether_05.png",
+    "G2_weapons/SPEAR/frames/G2_SPEAR_plumb_drop_tether_06.png",
+    "G2_weapons/SPEAR/frames/G2_SPEAR_plumb_drop_tether_07.png",
+    "G2_weapons/SPEAR/frames/G2_SPEAR_plumb_drop_tether_08.png",
+    "G2_weapons/SPEAR/frames/G2_SPEAR_three_quarter.png",
+    "G2_weapons/SPEAR/frames_2x/G2_SPEAR_edge.png",
+    "G2_weapons/SPEAR/frames_2x/G2_SPEAR_front.png",
+    "G2_weapons/SPEAR/frames_2x/G2_SPEAR_plumb_drop_tether_01.png",
+    "G2_weapons/SPEAR/frames_2x/G2_SPEAR_plumb_drop_tether_02.png",
+    "G2_weapons/SPEAR/frames_2x/G2_SPEAR_plumb_drop_tether_03.png",
+    "G2_weapons/SPEAR/frames_2x/G2_SPEAR_plumb_drop_tether_04.png",
+    "G2_weapons/SPEAR/frames_2x/G2_SPEAR_plumb_drop_tether_05.png",
+    "G2_weapons/SPEAR/frames_2x/G2_SPEAR_plumb_drop_tether_06.png",
+    "G2_weapons/SPEAR/frames_2x/G2_SPEAR_plumb_drop_tether_07.png",
+    "G2_weapons/SPEAR/frames_2x/G2_SPEAR_plumb_drop_tether_08.png",
+    "G2_weapons/SPEAR/frames_2x/G2_SPEAR_three_quarter.png"
+  ],
+  "status": {
+    "state": "completed",
+    "animations_generated": true,
+    "notes": "All prompts (2.2a, 2.2b) complete. Minor AI note on 2.2b pose 8: spear omitted while pulling taut left tether."
+  }
+}

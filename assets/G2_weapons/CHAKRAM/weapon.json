@@ -1,0 +1,79 @@
+{
+  "id": "CHAKRAM",
+  "group": "G2",
+  "name": "Prism Chakram",
+  "obtained": "Chapter V, forged by Kesh from Lumen's core shard",
+  "design": "Flat ring blade (~30 cm) with a crystalline prism segment on one arc, brass outer rim, thin pale cyan inner glow, hand grip cutout",
+  "role": "Ranged weapon, reflects beams, solves light puzzles",
+  "stats": {
+    "light_dmg": 7,
+    "light_frames_60fps": {
+      "startup": 6,
+      "active": 2,
+      "recovery": 8
+    },
+    "heavy_dmg": 12,
+    "heavy_frames_60fps": {
+      "startup": 10,
+      "active": 3,
+      "recovery": 14
+    },
+    "range_tiles": 6,
+    "speed": "fast"
+  },
+  "combos": [
+    {
+      "name": "Glint",
+      "input": "L",
+      "effect": "Throw and return"
+    },
+    {
+      "name": "Triple Refraction",
+      "input": "L, L, L",
+      "effect": "Throw that ricochets off up to three surfaces"
+    },
+    {
+      "name": "Mirror Catch",
+      "input": "Parry",
+      "effect": "Reflects an enemy beam back at its source"
+    },
+    {
+      "name": "Halo Guard",
+      "input": "Hold H",
+      "effect": "Chakram orbits Mira and blocks projectiles"
+    }
+  ],
+  "files": [
+    "G2_weapons/CHAKRAM/G2_CHAKRAM_ref.png",
+    "G2_weapons/CHAKRAM/G2_CHAKRAM_ref_sheet.png",
+    "G2_weapons/CHAKRAM/G2_CHAKRAM_triple_refraction_strip.png",
+    "G2_weapons/CHAKRAM/G2_CHAKRAM_triple_refraction_strip_sheet.png",
+    "G2_weapons/CHAKRAM/frames/G2_CHAKRAM_front.png",
+    "G2_weapons/CHAKRAM/frames/G2_CHAKRAM_side.png",
+    "G2_weapons/CHAKRAM/frames/G2_CHAKRAM_three_quarter.png",
+    "G2_weapons/CHAKRAM/frames/G2_CHAKRAM_triple_refraction_01.png",
+    "G2_weapons/CHAKRAM/frames/G2_CHAKRAM_triple_refraction_02.png",
+    "G2_weapons/CHAKRAM/frames/G2_CHAKRAM_triple_refraction_03.png",
+    "G2_weapons/CHAKRAM/frames/G2_CHAKRAM_triple_refraction_04.png",
+    "G2_weapons/CHAKRAM/frames/G2_CHAKRAM_triple_refraction_05.png",
+    "G2_weapons/CHAKRAM/frames/G2_CHAKRAM_triple_refraction_06.png",
+    "G2_weapons/CHAKRAM/frames/G2_CHAKRAM_triple_refraction_07.png",
+    "G2_weapons/CHAKRAM/frames/G2_CHAKRAM_triple_refraction_08.png",
+    "G2_weapons/CHAKRAM/frames_2x/G2_CHAKRAM_front.png",
+    "G2_weapons/CHAKRAM/frames_2x/G2_CHAKRAM_side.png",
+    "G2_weapons/CHAKRAM/frames_2x/G2_CHAKRAM_three_quarter.png",
+    "G2_weapons/CHAKRAM/frames_2x/G2_CHAKRAM_triple_refraction_01.png",
+    "G2_weapons/CHAKRAM/frames_2x/G2_CHAKRAM_triple_refraction_02.png",
+    "G2_weapons/CHAKRAM/frames_2x/G2_CHAKRAM_triple_refraction_03.png",
+    "G2_weapons/CHAKRAM/frames_2x/G2_CHAKRAM_triple_refraction_04.png",
+    "G2_weapons/CHAKRAM/frames_2x/G2_CHAKRAM_triple_refraction_05.png",
+    "G2_weapons/CHAKRAM/frames_2x/G2_CHAKRAM_triple_refraction_06.png",
+    "G2_weapons/CHAKRAM/frames_2x/G2_CHAKRAM_triple_refraction_07.png",
+    "G2_weapons/CHAKRAM/frames_2x/G2_CHAKRAM_triple_refraction_08.png"
+  ],
+  "status": {
+    "state": "completed",
+    "animations_generated": true,
+    "notes": "All prompts (2.3a, 2.3b) complete. Minor AI note on 2.3b pose 2: extra back-hand chakram alongside thrown projectile."
+  }
+}

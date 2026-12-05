@@ -1,0 +1,73 @@
+{
+  "id": "BRANNOCH",
+  "group": "G3",
+  "name": "Brannoch",
+  "role": "Hostile, then loyal warden of the Gravity Gardens; gives the Plumb Spear and Trial B in Chapter VII",
+  "age_and_build": "About 55, tall, broad",
+  "stats": {
+    "combatant_in_story": false,
+    "scene_fight_health": 140,
+    "scene_fight_attack": 12,
+    "speed_tiles_per_s": 3.5
+  },
+  "props": [
+    "Pruning hook",
+    "Seed pouch",
+    "Fig sapling"
+  ],
+  "animations_12fps": [
+    {
+      "state": "idle",
+      "frames": 8
+    },
+    {
+      "state": "prune",
+      "frames": 8
+    },
+    {
+      "state": "walk",
+      "frames": 8
+    },
+    {
+      "state": "kneel_sapling",
+      "frames": 10
+    },
+    {
+      "state": "lower_hook",
+      "frames": 6
+    }
+  ],
+  "files": [
+    "G3_side_characters/BRANNOCH/G3_BRANNOCH_anim_strip.png",
+    "G3_side_characters/BRANNOCH/G3_BRANNOCH_anim_strip_sheet.png",
+    "G3_side_characters/BRANNOCH/G3_BRANNOCH_ref.png",
+    "G3_side_characters/BRANNOCH/G3_BRANNOCH_ref_sheet.png",
+    "G3_side_characters/BRANNOCH/frames/G3_BRANNOCH_anim_01.png",
+    "G3_side_characters/BRANNOCH/frames/G3_BRANNOCH_anim_02.png",
+    "G3_side_characters/BRANNOCH/frames/G3_BRANNOCH_anim_03.png",
+    "G3_side_characters/BRANNOCH/frames/G3_BRANNOCH_anim_04.png",
+    "G3_side_characters/BRANNOCH/frames/G3_BRANNOCH_anim_05.png",
+    "G3_side_characters/BRANNOCH/frames/G3_BRANNOCH_anim_06.png",
+    "G3_side_characters/BRANNOCH/frames/G3_BRANNOCH_anim_07.png",
+    "G3_side_characters/BRANNOCH/frames/G3_BRANNOCH_anim_08.png",
+    "G3_side_characters/BRANNOCH/frames/G3_BRANNOCH_back.png",
+    "G3_side_characters/BRANNOCH/frames/G3_BRANNOCH_front.png",
+    "G3_side_characters/BRANNOCH/frames/G3_BRANNOCH_side.png",
+    "G3_side_characters/BRANNOCH/frames_2x/G3_BRANNOCH_anim_01.png",
+    "G3_side_characters/BRANNOCH/frames_2x/G3_BRANNOCH_anim_02.png",
+    "G3_side_characters/BRANNOCH/frames_2x/G3_BRANNOCH_anim_03.png",
+    "G3_side_characters/BRANNOCH/frames_2x/G3_BRANNOCH_anim_04.png",
+    "G3_side_characters/BRANNOCH/frames_2x/G3_BRANNOCH_anim_05.png",
+    "G3_side_characters/BRANNOCH/frames_2x/G3_BRANNOCH_anim_06.png",
+    "G3_side_characters/BRANNOCH/frames_2x/G3_BRANNOCH_anim_07.png",
+    "G3_side_characters/BRANNOCH/frames_2x/G3_BRANNOCH_anim_08.png",
+    "G3_side_characters/BRANNOCH/frames_2x/G3_BRANNOCH_back.png",
+    "G3_side_characters/BRANNOCH/frames_2x/G3_BRANNOCH_front.png",
+    "G3_side_characters/BRANNOCH/frames_2x/G3_BRANNOCH_side.png"
+  ],
+  "status": {
+    "state": "completed",
+    "animations_generated": true,
+    "notes": "All prompts (3.6a, 3.6b) complete. Minor AI note: pose 1 faces front and pose 6 shows a shortened pruning hook shaft."
+  }
+}

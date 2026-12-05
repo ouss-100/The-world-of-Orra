@@ -1,0 +1,82 @@
+{
+  "id": "MERIDIAN",
+  "group": "G2",
+  "name": "The Meridian Sword",
+  "obtained": "Chapter VII, after the three trials (Lyra, Brannoch, Oren); joined at the Core forge",
+  "design": "Pale single-edged blade (~90 cm) with thin cyan line through its center, lens in crossguard, wick-cord wrapped hilt, heartwood guard, brass fittings",
+  "role": "Final weapon, balanced, every swing is followed half a beat later by a faint afterstrike",
+  "stats": {
+    "light_dmg": 12,
+    "light_frames_60fps": {
+      "startup": 6,
+      "active": 3,
+      "recovery": 9
+    },
+    "heavy_dmg": 22,
+    "heavy_frames_60fps": {
+      "startup": 11,
+      "active": 4,
+      "recovery": 15
+    },
+    "afterstrike_dmg": 6,
+    "reach_tiles": 1.6
+  },
+  "combos": [
+    {
+      "name": "Meridian Cut",
+      "input": "L, L, L, H",
+      "effect": "Four-hit chain with an afterstrike on the last hit"
+    },
+    {
+      "name": "Long Arc",
+      "input": "H",
+      "effect": "Long cut that marks the target for an afterstrike"
+    },
+    {
+      "name": "Horizon Break",
+      "input": "Aerial H",
+      "effect": "Plunging slash with a horizontal shockwave"
+    },
+    {
+      "name": "Resonant Stance",
+      "input": "Parry, then L",
+      "effect": "Counter with afterstrike"
+    }
+  ],
+  "files": [
+    "G2_weapons/MERIDIAN/G2_MERIDIAN_cut_strip.png",
+    "G2_weapons/MERIDIAN/G2_MERIDIAN_cut_strip_sheet.png",
+    "G2_weapons/MERIDIAN/G2_MERIDIAN_forge_keyart.png",
+    "G2_weapons/MERIDIAN/G2_MERIDIAN_ref.png",
+    "G2_weapons/MERIDIAN/G2_MERIDIAN_ref_sheet.png",
+    "G2_weapons/MERIDIAN/frames/G2_MERIDIAN_blazing.png",
+    "G2_weapons/MERIDIAN/frames/G2_MERIDIAN_cut_01.png",
+    "G2_weapons/MERIDIAN/frames/G2_MERIDIAN_cut_02.png",
+    "G2_weapons/MERIDIAN/frames/G2_MERIDIAN_cut_03.png",
+    "G2_weapons/MERIDIAN/frames/G2_MERIDIAN_cut_04.png",
+    "G2_weapons/MERIDIAN/frames/G2_MERIDIAN_cut_05.png",
+    "G2_weapons/MERIDIAN/frames/G2_MERIDIAN_cut_06.png",
+    "G2_weapons/MERIDIAN/frames/G2_MERIDIAN_cut_07.png",
+    "G2_weapons/MERIDIAN/frames/G2_MERIDIAN_cut_08.png",
+    "G2_weapons/MERIDIAN/frames/G2_MERIDIAN_edge.png",
+    "G2_weapons/MERIDIAN/frames/G2_MERIDIAN_side.png",
+    "G2_weapons/MERIDIAN/frames/G2_MERIDIAN_three_quarter.png",
+    "G2_weapons/MERIDIAN/frames_2x/G2_MERIDIAN_blazing.png",
+    "G2_weapons/MERIDIAN/frames_2x/G2_MERIDIAN_cut_01.png",
+    "G2_weapons/MERIDIAN/frames_2x/G2_MERIDIAN_cut_02.png",
+    "G2_weapons/MERIDIAN/frames_2x/G2_MERIDIAN_cut_03.png",
+    "G2_weapons/MERIDIAN/frames_2x/G2_MERIDIAN_cut_04.png",
+    "G2_weapons/MERIDIAN/frames_2x/G2_MERIDIAN_cut_05.png",
+    "G2_weapons/MERIDIAN/frames_2x/G2_MERIDIAN_cut_06.png",
+    "G2_weapons/MERIDIAN/frames_2x/G2_MERIDIAN_cut_07.png",
+    "G2_weapons/MERIDIAN/frames_2x/G2_MERIDIAN_cut_08.png",
+    "G2_weapons/MERIDIAN/frames_2x/G2_MERIDIAN_edge.png",
+    "G2_weapons/MERIDIAN/frames_2x/G2_MERIDIAN_side.png",
+    "G2_weapons/MERIDIAN/frames_2x/G2_MERIDIAN_three_quarter.png"
+  ],
+  "status": {
+    "state": "completed",
+    "animations_generated": true,
+    "notes": "All prompts (2.5a, 2.5b, 2.5c) complete. Note: base sheet 2.5a shows double-edged unlit fuller; combo strip 2.5b and Core forge key art 2.5c accurately render the single glowing-line blade."
+  }
+}

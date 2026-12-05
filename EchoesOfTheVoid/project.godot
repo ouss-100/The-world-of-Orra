@@ -1,0 +1,14 @@
+; Engine configuration file (minimal, structure only).
+; Open in Godot 4.x. Input actions, autoloads and rendering settings are added in Milestone 0.
+
+config_version=5
+
+[application]
+
+config/name="Echoes of the Void"
+config/features=PackedStringArray("4.3")
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080

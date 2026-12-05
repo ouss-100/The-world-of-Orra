@@ -1,0 +1,52 @@
+{
+  "id": "VIGIL",
+  "group": "G5",
+  "name": "Vigil",
+  "chapter": "I",
+  "role": "Observatory guardian that tests whether Mira has earned the Loom",
+  "phases": [
+    "1: Two Locks",
+    "2: Wide Orbit",
+    "3: Collapse"
+  ],
+  "stats": {
+    "type": "puzzle boss",
+    "target_duration": "3 to 4 min",
+    "switch_cycles_per_phase": 3
+  },
+  "attacks": [
+    "Ring sweep",
+    "Falling tiles",
+    "Beam sweep"
+  ],
+  "voice": "Calm, mechanical",
+  "files": [
+    "G5_bosses/VIGIL/G5_VIGIL_anim_strip.png",
+    "G5_bosses/VIGIL/G5_VIGIL_anim_strip_sheet.png",
+    "G5_bosses/VIGIL/G5_VIGIL_ref.png",
+    "G5_bosses/VIGIL/G5_VIGIL_ref_sheet.png",
+    "G5_bosses/VIGIL/frames/G5_VIGIL_anim_01.png",
+    "G5_bosses/VIGIL/frames/G5_VIGIL_anim_02.png",
+    "G5_bosses/VIGIL/frames/G5_VIGIL_anim_03.png",
+    "G5_bosses/VIGIL/frames/G5_VIGIL_anim_04.png",
+    "G5_bosses/VIGIL/frames/G5_VIGIL_anim_05.png",
+    "G5_bosses/VIGIL/frames/G5_VIGIL_anim_06.png",
+    "G5_bosses/VIGIL/frames/G5_VIGIL_front.png",
+    "G5_bosses/VIGIL/frames/G5_VIGIL_side.png",
+    "G5_bosses/VIGIL/frames/G5_VIGIL_unfolded.png",
+    "G5_bosses/VIGIL/frames_2x/G5_VIGIL_anim_01.png",
+    "G5_bosses/VIGIL/frames_2x/G5_VIGIL_anim_02.png",
+    "G5_bosses/VIGIL/frames_2x/G5_VIGIL_anim_03.png",
+    "G5_bosses/VIGIL/frames_2x/G5_VIGIL_anim_04.png",
+    "G5_bosses/VIGIL/frames_2x/G5_VIGIL_anim_05.png",
+    "G5_bosses/VIGIL/frames_2x/G5_VIGIL_anim_06.png",
+    "G5_bosses/VIGIL/frames_2x/G5_VIGIL_front.png",
+    "G5_bosses/VIGIL/frames_2x/G5_VIGIL_side.png",
+    "G5_bosses/VIGIL/frames_2x/G5_VIGIL_unfolded.png"
+  ],
+  "status": {
+    "state": "completed",
+    "animations_generated": true,
+    "notes": "All prompts (5.1a, 5.1b) complete. Note on 5.1b: pose 3 beam ends in a smooth alpha taper; pose 4 isolates the intact single foreground Vigil above three complete falling stone tiles."
+  }
+}

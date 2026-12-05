@@ -1,0 +1,54 @@
+{
+  "id": "STATIC",
+  "group": "G4",
+  "name": "Static Bearer",
+  "appears": "Chapter IV onward",
+  "outline_colour": "#B45CFF to #FFB454 (never cyan)",
+  "stats": {
+    "health": 60,
+    "attack": 14,
+    "speed_tiles_per_s": 1.8,
+    "telegraph_frames_60fps": 24
+  },
+  "attacks": [
+    "Shield bash",
+    "Overhead chop"
+  ],
+  "counter": "Parry, then counter",
+  "animations_12fps": [
+    {
+      "state": "march",
+      "frames": 8
+    },
+    {
+      "state": "shield_up",
+      "frames": 4
+    },
+    {
+      "state": "bash",
+      "frames": 6
+    },
+    {
+      "state": "stagger",
+      "frames": 6
+    },
+    {
+      "state": "death",
+      "frames": 8
+    }
+  ],
+  "files": [
+    "G4_monsters/STATIC/G4_STATIC_ref.png",
+    "G4_monsters/STATIC/G4_STATIC_ref_sheet.png",
+    "G4_monsters/STATIC/frames/G4_STATIC_back.png",
+    "G4_monsters/STATIC/frames/G4_STATIC_front.png",
+    "G4_monsters/STATIC/frames/G4_STATIC_side.png",
+    "G4_monsters/STATIC/frames_2x/G4_STATIC_back.png",
+    "G4_monsters/STATIC/frames_2x/G4_STATIC_front.png",
+    "G4_monsters/STATIC/frames_2x/G4_STATIC_side.png"
+  ],
+  "status": {
+    "state": "completed",
+    "animations_generated": false
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "WEIGHT",
+  "group": "G4",
+  "name": "Weight",
+  "appears": "Chapter VI onward",
+  "outline_colour": "#B45CFF to #FFB454 (never cyan)",
+  "behaviour": "Slow, area slam",
+  "stats": {
+    "health": 120,
+    "attack": 24,
+    "speed_tiles_per_s": 1.2,
+    "telegraph_frames_60fps": 40
+  },
+  "counter": "Hourglass Gauntlets or a timed switch trap",
+  "animations_12fps": [
+    {
+      "state": "step",
+      "frames": 8
+    },
+    {
+      "state": "slam_telegraph",
+      "frames": 8
+    },
+    {
+      "state": "slam_impact",
+      "frames": 6
+    },
+    {
+      "state": "frozen",
+      "frames": 4
+    },
+    {
+      "state": "collapse",
+      "frames": 10
+    }
+  ],
+  "files": [
+    "G4_monsters/WEIGHT/G4_WEIGHT_ref.png",
+    "G4_monsters/WEIGHT/G4_WEIGHT_ref_sheet.png",
+    "G4_monsters/WEIGHT/frames/G4_WEIGHT_back.png",
+    "G4_monsters/WEIGHT/frames/G4_WEIGHT_front.png",
+    "G4_monsters/WEIGHT/frames/G4_WEIGHT_side.png",
+    "G4_monsters/WEIGHT/frames_2x/G4_WEIGHT_back.png",
+    "G4_monsters/WEIGHT/frames_2x/G4_WEIGHT_front.png",
+    "G4_monsters/WEIGHT/frames_2x/G4_WEIGHT_side.png"
+  ],
+  "status": {
+    "state": "completed",
+    "animations_generated": false
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "GAUNTLETS",
+  "group": "G2",
+  "name": "Hourglass Gauntlets",
+  "obtained": "Chapter VI, from Neru in the reading room",
+  "design": "Pair of brass-and-leather gauntlets, small sealed hourglass crystal on each forearm with glowing cyan sand, engraved Maker numerals on the knuckles",
+  "role": "Close-range delayed hits, time-stop on heavy objects, timed switch puzzles",
+  "stats": {
+    "light_dmg": 9,
+    "light_delayed_dmg": 9,
+    "light_frames_60fps": {
+      "startup": 8,
+      "active": 2,
+      "recovery": 10
+    },
+    "heavy_dmg": 20,
+    "heavy_frames_60fps": {
+      "startup": 14,
+      "active": 4,
+      "recovery": 18
+    },
+    "reach_tiles": 0.8,
+    "speed": "medium"
+  },
+  "combos": [
+    {
+      "name": "Pause Strike",
+      "input": "L",
+      "effect": "Hit that lands twice: now and 0.5 s later"
+    },
+    {
+      "name": "Sandfall",
+      "input": "L, L, H",
+      "effect": "Rapid punches, then an overhead slam that releases a sand burst"
+    },
+    {
+      "name": "Time-Stop Palm",
+      "input": "Hold H",
+      "effect": "Freezes a Weight or a platform for 2 seconds"
+    },
+    {
+      "name": "Rewind Parry",
+      "input": "Parry",
+      "effect": "Wider parry window (10 frames) that sends a short rewind pulse"
+    }
+  ],
+  "files": [
+    "G2_weapons/GAUNTLETS/G2_GAUNTLETS_pause_timestop_strip.png",
+    "G2_weapons/GAUNTLETS/G2_GAUNTLETS_pause_timestop_strip_sheet.png",
+    "G2_weapons/GAUNTLETS/G2_GAUNTLETS_ref.png",
+    "G2_weapons/GAUNTLETS/G2_GAUNTLETS_ref_sheet.png",
+    "G2_weapons/GAUNTLETS/frames/G2_GAUNTLETS_pair.png",
+    "G2_weapons/GAUNTLETS/frames/G2_GAUNTLETS_palm.png",
+    "G2_weapons/GAUNTLETS/frames/G2_GAUNTLETS_pause_timestop_01.png",
+    "G2_weapons/GAUNTLETS/frames/G2_GAUNTLETS_pause_timestop_02.png",
+    "G2_weapons/GAUNTLETS/frames/G2_GAUNTLETS_pause_timestop_03.png",
+    "G2_weapons/GAUNTLETS/frames/G2_GAUNTLETS_pause_timestop_04.png",
+    "G2_weapons/GAUNTLETS/frames/G2_GAUNTLETS_pause_timestop_05.png",
+    "G2_weapons/GAUNTLETS/frames/G2_GAUNTLETS_pause_timestop_06.png",
+    "G2_weapons/GAUNTLETS/frames/G2_GAUNTLETS_pause_timestop_07.png",
+    "G2_weapons/GAUNTLETS/frames/G2_GAUNTLETS_pause_timestop_08.png",
+    "G2_weapons/GAUNTLETS/frames/G2_GAUNTLETS_side.png",
+    "G2_weapons/GAUNTLETS/frames/G2_GAUNTLETS_top.png",
+    "G2_weapons/GAUNTLETS/frames_2x/G2_GAUNTLETS_pair.png",
+    "G2_weapons/GAUNTLETS/frames_2x/G2_GAUNTLETS_palm.png",
+    "G2_weapons/GAUNTLETS/frames_2x/G2_GAUNTLETS_pause_timestop_01.png",
+    "G2_weapons/GAUNTLETS/frames_2x/G2_GAUNTLETS_pause_timestop_02.png",
+    "G2_weapons/GAUNTLETS/frames_2x/G2_GAUNTLETS_pause_timestop_03.png",
+    "G2_weapons/GAUNTLETS/frames_2x/G2_GAUNTLETS_pause_timestop_04.png",
+    "G2_weapons/GAUNTLETS/frames_2x/G2_GAUNTLETS_pause_timestop_05.png",
+    "G2_weapons/GAUNTLETS/frames_2x/G2_GAUNTLETS_pause_timestop_06.png",
+    "G2_weapons/GAUNTLETS/frames_2x/G2_GAUNTLETS_pause_timestop_07.png",
+    "G2_weapons/GAUNTLETS/frames_2x/G2_GAUNTLETS_pause_timestop_08.png",
+    "G2_weapons/GAUNTLETS/frames_2x/G2_GAUNTLETS_side.png",
+    "G2_weapons/GAUNTLETS/frames_2x/G2_GAUNTLETS_top.png"
+  ],
+  "status": {
+    "state": "completed",
+    "animations_generated": true,
+    "notes": "All prompts (2.4a, 2.4b) complete. Note on 2.4a: top inner-palm view has mirrored thumb."
+  }
+}

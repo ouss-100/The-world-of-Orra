@@ -1,0 +1,79 @@
+{
+  "id": "KNIFE",
+  "group": "G2",
+  "name": "Lantern Knife",
+  "obtained": "Chapter IV, from Lyra at the Wick camp",
+  "design": "Short curved blade (~40 cm) of pale steel lit by thin cyan edge-glow, brass lantern-style guard, wrapped cord grip, small glowing wick-crystal pommel",
+  "role": "Fast, precise, tool for cutting ropes and breaking shielded crystals",
+  "stats": {
+    "light_dmg": 8,
+    "light_frames_60fps": {
+      "startup": 4,
+      "active": 2,
+      "recovery": 6
+    },
+    "heavy_dmg": 14,
+    "heavy_frames_60fps": {
+      "startup": 9,
+      "active": 3,
+      "recovery": 12
+    },
+    "reach_tiles": 1.0,
+    "speed": "fastest"
+  },
+  "combos": [
+    {
+      "name": "Three-Count",
+      "input": "L, L, L",
+      "effect": "Three quick slashes, last one pushes the enemy back"
+    },
+    {
+      "name": "Wick Flick",
+      "input": "L, L, H",
+      "effect": "Two cuts then an upward flick that launches light enemies"
+    },
+    {
+      "name": "Snuff Counter",
+      "input": "Parry, then L",
+      "effect": "Instant counter that extinguishes a Hollow Echo's telegraph"
+    },
+    {
+      "name": "Cinder Dash",
+      "input": "Dodge, then L",
+      "effect": "Dashing slash through a gap"
+    }
+  ],
+  "files": [
+    "G2_weapons/KNIFE/G2_KNIFE_ref.png",
+    "G2_weapons/KNIFE/G2_KNIFE_ref_sheet.png",
+    "G2_weapons/KNIFE/G2_KNIFE_three_count_strip.png",
+    "G2_weapons/KNIFE/G2_KNIFE_three_count_strip_sheet.png",
+    "G2_weapons/KNIFE/frames/G2_KNIFE_side.png",
+    "G2_weapons/KNIFE/frames/G2_KNIFE_three_count_01.png",
+    "G2_weapons/KNIFE/frames/G2_KNIFE_three_count_02.png",
+    "G2_weapons/KNIFE/frames/G2_KNIFE_three_count_03.png",
+    "G2_weapons/KNIFE/frames/G2_KNIFE_three_count_04.png",
+    "G2_weapons/KNIFE/frames/G2_KNIFE_three_count_05.png",
+    "G2_weapons/KNIFE/frames/G2_KNIFE_three_count_06.png",
+    "G2_weapons/KNIFE/frames/G2_KNIFE_three_count_07.png",
+    "G2_weapons/KNIFE/frames/G2_KNIFE_three_count_08.png",
+    "G2_weapons/KNIFE/frames/G2_KNIFE_three_quarter.png",
+    "G2_weapons/KNIFE/frames/G2_KNIFE_top.png",
+    "G2_weapons/KNIFE/frames_2x/G2_KNIFE_side.png",
+    "G2_weapons/KNIFE/frames_2x/G2_KNIFE_three_count_01.png",
+    "G2_weapons/KNIFE/frames_2x/G2_KNIFE_three_count_02.png",
+    "G2_weapons/KNIFE/frames_2x/G2_KNIFE_three_count_03.png",
+    "G2_weapons/KNIFE/frames_2x/G2_KNIFE_three_count_04.png",
+    "G2_weapons/KNIFE/frames_2x/G2_KNIFE_three_count_05.png",
+    "G2_weapons/KNIFE/frames_2x/G2_KNIFE_three_count_06.png",
+    "G2_weapons/KNIFE/frames_2x/G2_KNIFE_three_count_07.png",
+    "G2_weapons/KNIFE/frames_2x/G2_KNIFE_three_count_08.png",
+    "G2_weapons/KNIFE/frames_2x/G2_KNIFE_three_quarter.png",
+    "G2_weapons/KNIFE/frames_2x/G2_KNIFE_top.png"
+  ],
+  "status": {
+    "state": "completed",
+    "animations_generated": true,
+    "notes": "All prompts (2.1a, 2.1b) complete. Minor AI note on 2.1b strip: poses 1, 4, 5, and 7 include a second off-hand knife."
+  }
+}

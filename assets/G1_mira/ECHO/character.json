@@ -1,0 +1,77 @@
+{
+  "id": "ECHO",
+  "group": "G1",
+  "name": "The Echo (Mira's shadow)",
+  "role": "Core puzzle ability used from the first room to the last",
+  "rule": "Cannot attack or damage enemies; enemies cannot see, target or hurt it. Only repeats movement and interactions to solve puzzles.",
+  "visual": {
+    "colour": "#8FE9FF",
+    "opacity": 0.55,
+    "outline": "bright cyan",
+    "playback_indicator": "Small cyan marker above head showing next recorded action"
+  },
+  "states": [
+    "recording",
+    "replaying",
+    "paused",
+    "blocked",
+    "success",
+    "fading_out"
+  ],
+  "animations_12fps": [
+    {
+      "state": "spawn",
+      "frames": 8,
+      "description": "Peels out of Mira's shadow with a ring ripple"
+    },
+    {
+      "state": "replay",
+      "frames": "mirrors Mira",
+      "description": "Always mirrors Mira's exact animation set at 55% opacity"
+    },
+    {
+      "state": "paused",
+      "frames": 6,
+      "description": "Holds still, outline pulses slowly"
+    },
+    {
+      "state": "blocked",
+      "frames": 6,
+      "description": "Outline stutters, tiny red-violet cracks"
+    },
+    {
+      "state": "success",
+      "frames": 6,
+      "description": "Brief bright flash, ring expands"
+    },
+    {
+      "state": "despawn",
+      "frames": 8,
+      "description": "Breaks into cyan particles drifting upward"
+    }
+  ],
+  "files": [
+    "G1_mira/ECHO/G1_ECHO_ref.png",
+    "G1_mira/ECHO/G1_ECHO_ref_sheet.png",
+    "G1_mira/ECHO/G1_ECHO_states.png",
+    "G1_mira/ECHO/G1_ECHO_states_sheet.png",
+    "G1_mira/ECHO/frames/G1_ECHO_blocked.png",
+    "G1_mira/ECHO/frames/G1_ECHO_despawn.png",
+    "G1_mira/ECHO/frames/G1_ECHO_mid_run.png",
+    "G1_mira/ECHO/frames/G1_ECHO_paused.png",
+    "G1_mira/ECHO/frames/G1_ECHO_recording.png",
+    "G1_mira/ECHO/frames/G1_ECHO_replaying.png",
+    "G1_mira/ECHO/frames/G1_ECHO_success.png",
+    "G1_mira/ECHO/frames_2x/G1_ECHO_blocked.png",
+    "G1_mira/ECHO/frames_2x/G1_ECHO_despawn.png",
+    "G1_mira/ECHO/frames_2x/G1_ECHO_mid_run.png",
+    "G1_mira/ECHO/frames_2x/G1_ECHO_paused.png",
+    "G1_mira/ECHO/frames_2x/G1_ECHO_recording.png",
+    "G1_mira/ECHO/frames_2x/G1_ECHO_replaying.png",
+    "G1_mira/ECHO/frames_2x/G1_ECHO_success.png"
+  ],
+  "status": {
+    "state": "completed",
+    "animations_generated": true
+  }
+}

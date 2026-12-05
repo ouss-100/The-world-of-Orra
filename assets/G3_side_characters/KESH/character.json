@@ -1,0 +1,58 @@
+{
+  "id": "KESH",
+  "group": "G3",
+  "name": "Kesh Odrin",
+  "role": "Salvager and ferry pilot, comic relief and loyal ally, forges the Prism Chakram in Chapter V",
+  "age_and_build": "About 32, lean, wiry",
+  "stats": {
+    "combatant": false,
+    "walk_speed_tiles_per_s": 4.0,
+    "skiff_top_speed_tiles_per_s": 12.0
+  },
+  "props": [
+    "Grappling rope",
+    "Hammer",
+    "Skiff Last Resort"
+  ],
+  "animations_12fps": [
+    {
+      "state": "idle",
+      "frames": 8
+    },
+    {
+      "state": "steer",
+      "frames": 8
+    },
+    {
+      "state": "paint_hull",
+      "frames": 10
+    },
+    {
+      "state": "shrug",
+      "frames": 6
+    },
+    {
+      "state": "forge",
+      "frames": 10
+    },
+    {
+      "state": "skiff_dive",
+      "frames": 6
+    }
+  ],
+  "files": [
+    "G3_side_characters/KESH/G3_KESH_ref.png",
+    "G3_side_characters/KESH/G3_KESH_ref_sheet.png",
+    "G3_side_characters/KESH/frames/G3_KESH_back.png",
+    "G3_side_characters/KESH/frames/G3_KESH_front.png",
+    "G3_side_characters/KESH/frames/G3_KESH_side.png",
+    "G3_side_characters/KESH/frames_2x/G3_KESH_back.png",
+    "G3_side_characters/KESH/frames_2x/G3_KESH_front.png",
+    "G3_side_characters/KESH/frames_2x/G3_KESH_side.png"
+  ],
+  "status": {
+    "state": "completed",
+    "animations_generated": false,
+    "notes": "Character sheet complete; sleeve scorch mark appears on opposite shoulder between front and side views."
+  }
+}

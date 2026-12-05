@@ -1,0 +1,53 @@
+{
+  "id": "LENSER",
+  "group": "G4",
+  "name": "Lenser",
+  "appears": "Mirrored Halls and Chapter V rooms",
+  "outline_colour": "#B45CFF to #FFB454 (never cyan)",
+  "stats": {
+    "health": 25,
+    "beam_damage": 12,
+    "rotation_speed_deg_per_s": 90
+  },
+  "counter": "Reflect with the Chakram or block with Halo Guard",
+  "animations_12fps": [
+    {
+      "state": "idle_hover",
+      "frames": 8
+    },
+    {
+      "state": "charge",
+      "frames": 6
+    },
+    {
+      "state": "beam_fire",
+      "frames": 4
+    },
+    {
+      "state": "stunned",
+      "frames": 6
+    },
+    {
+      "state": "shatter",
+      "frames": 8
+    }
+  ],
+  "files": [
+    "G4_monsters/LENSER/G4_LENSER_ref.png",
+    "G4_monsters/LENSER/G4_LENSER_ref_sheet.png",
+    "G4_monsters/LENSER/frames/G4_LENSER_charge.png",
+    "G4_monsters/LENSER/frames/G4_LENSER_fire.png",
+    "G4_monsters/LENSER/frames/G4_LENSER_front.png",
+    "G4_monsters/LENSER/frames/G4_LENSER_side.png",
+    "G4_monsters/LENSER/frames/G4_LENSER_three_quarter.png",
+    "G4_monsters/LENSER/frames_2x/G4_LENSER_charge.png",
+    "G4_monsters/LENSER/frames_2x/G4_LENSER_fire.png",
+    "G4_monsters/LENSER/frames_2x/G4_LENSER_front.png",
+    "G4_monsters/LENSER/frames_2x/G4_LENSER_side.png",
+    "G4_monsters/LENSER/frames_2x/G4_LENSER_three_quarter.png"
+  ],
+  "status": {
+    "state": "completed",
+    "animations_generated": false
+  }
+}

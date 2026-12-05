@@ -1,0 +1,45 @@
+{
+  "id": "YSOLDE",
+  "group": "G3",
+  "name": "Ysolde Quen",
+  "role": "Founder of the Makers and inventor of the Loom; appears only as a translucent echo",
+  "stats": {
+    "combatant": false,
+    "can_be_hit": false,
+    "walk_speed_tiles_per_s": 2.0
+  },
+  "animations_12fps": [
+    {
+      "state": "reach_lever",
+      "frames": 10
+    },
+    {
+      "state": "steady",
+      "frames": 8
+    },
+    {
+      "state": "look_at_mira",
+      "frames": 8
+    },
+    {
+      "state": "fade_out",
+      "frames": 12
+    }
+  ],
+  "files": [
+    "G3_side_characters/YSOLDE/G3_YSOLDE_ref.png",
+    "G3_side_characters/YSOLDE/G3_YSOLDE_ref_sheet.png",
+    "G3_side_characters/YSOLDE/frames/G3_YSOLDE_back.png",
+    "G3_side_characters/YSOLDE/frames/G3_YSOLDE_face.png",
+    "G3_side_characters/YSOLDE/frames/G3_YSOLDE_front.png",
+    "G3_side_characters/YSOLDE/frames/G3_YSOLDE_side.png",
+    "G3_side_characters/YSOLDE/frames_2x/G3_YSOLDE_back.png",
+    "G3_side_characters/YSOLDE/frames_2x/G3_YSOLDE_face.png",
+    "G3_side_characters/YSOLDE/frames_2x/G3_YSOLDE_front.png",
+    "G3_side_characters/YSOLDE/frames_2x/G3_YSOLDE_side.png"
+  ],
+  "status": {
+    "state": "completed",
+    "animations_generated": false
+  }
+}

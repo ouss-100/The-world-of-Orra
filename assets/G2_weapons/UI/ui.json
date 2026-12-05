@@ -1,0 +1,41 @@
+{
+  "id": "UI",
+  "group": "G2",
+  "name": "Weapon Swap Card Icons (2.6)",
+  "role": "Five front-facing glossy UI weapon icons inside circular cyan-ring frames",
+  "weapons": [
+    "KNIFE",
+    "SPEAR",
+    "CHAKRAM",
+    "GAUNTLETS",
+    "MERIDIAN"
+  ],
+  "files": [
+    "G2_weapons/UI/G2_UI_weapons.png",
+    "G2_weapons/UI/G2_UI_weapons_sheet.png",
+    "G2_weapons/UI/frames/G2_UI_icon_chakram.png",
+    "G2_weapons/UI/frames/G2_UI_icon_gauntlets.png",
+    "G2_weapons/UI/frames/G2_UI_icon_knife.png",
+    "G2_weapons/UI/frames/G2_UI_icon_meridian.png",
+    "G2_weapons/UI/frames/G2_UI_icon_spear.png",
+    "G2_weapons/UI/frames_2x/G2_UI_icon_chakram.png",
+    "G2_weapons/UI/frames_2x/G2_UI_icon_gauntlets.png",
+    "G2_weapons/UI/frames_2x/G2_UI_icon_knife.png",
+    "G2_weapons/UI/frames_2x/G2_UI_icon_meridian.png",
+    "G2_weapons/UI/frames_2x/G2_UI_icon_spear.png",
+    "G2_weapons/UI/icons/G2_UI_icon_chakram.png",
+    "G2_weapons/UI/icons/G2_UI_icon_gauntlets.png",
+    "G2_weapons/UI/icons/G2_UI_icon_knife.png",
+    "G2_weapons/UI/icons/G2_UI_icon_meridian.png",
+    "G2_weapons/UI/icons/G2_UI_icon_spear.png",
+    "G2_weapons/UI/icons_2x/G2_UI_icon_chakram.png",
+    "G2_weapons/UI/icons_2x/G2_UI_icon_gauntlets.png",
+    "G2_weapons/UI/icons_2x/G2_UI_icon_knife.png",
+    "G2_weapons/UI/icons_2x/G2_UI_icon_meridian.png",
+    "G2_weapons/UI/icons_2x/G2_UI_icon_spear.png"
+  ],
+  "status": {
+    "state": "completed",
+    "animations_generated": false
+  }
+}

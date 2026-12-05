@@ -1,0 +1,33 @@
+{
+  "id": "UNDERSTUDY",
+  "group": "G5",
+  "name": "The Understudy",
+  "chapter": "IV",
+  "role": "Mira's own death echo, an enemy boss in the Understory that copies her moves",
+  "phases": [
+    "1: Mirrors movements",
+    "2: Adds Three-Count",
+    "3: Splits into two Shades"
+  ],
+  "stats": {
+    "stagger_bars": 3,
+    "attack": 12
+  },
+  "rule": "Violet-amber outline so it is never confused with Mira's cyan shadow",
+  "files": [
+    "G5_bosses/UNDERSTUDY/G5_UNDERSTUDY_ref.png",
+    "G5_bosses/UNDERSTUDY/G5_UNDERSTUDY_ref_sheet.png",
+    "G5_bosses/UNDERSTUDY/frames/G5_UNDERSTUDY_back.png",
+    "G5_bosses/UNDERSTUDY/frames/G5_UNDERSTUDY_front.png",
+    "G5_bosses/UNDERSTUDY/frames/G5_UNDERSTUDY_motion.png",
+    "G5_bosses/UNDERSTUDY/frames/G5_UNDERSTUDY_side.png",
+    "G5_bosses/UNDERSTUDY/frames_2x/G5_UNDERSTUDY_back.png",
+    "G5_bosses/UNDERSTUDY/frames_2x/G5_UNDERSTUDY_front.png",
+    "G5_bosses/UNDERSTUDY/frames_2x/G5_UNDERSTUDY_motion.png",
+    "G5_bosses/UNDERSTUDY/frames_2x/G5_UNDERSTUDY_side.png"
+  ],
+  "status": {
+    "state": "completed",
+    "animations_generated": false
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "THORNWHEEL",
+  "group": "G5",
+  "name": "Thornwheel",
+  "chapter": "II, returns in V",
+  "role": "Gravity-corrupted root titan, once a fig tree Brannoch's mother planted",
+  "phases": [
+    "1: Roots slam into their own base",
+    "2: Timed sweeps",
+    "3: Double gravity flip"
+  ],
+  "stats": {
+    "ch5_stagger_bars": 3,
+    "attack": 18
+  },
+  "attacks": [
+    "Root sweep",
+    "Root slam",
+    "Vine grab"
+  ],
+  "files": [
+    "G5_bosses/THORNWHEEL/G5_THORNWHEEL_ref.png",
+    "G5_bosses/THORNWHEEL/G5_THORNWHEEL_ref_sheet.png",
+    "G5_bosses/THORNWHEEL/frames/G5_THORNWHEEL_front.png",
+    "G5_bosses/THORNWHEEL/frames/G5_THORNWHEEL_three_quarter.png",
+    "G5_bosses/THORNWHEEL/frames_2x/G5_THORNWHEEL_front.png",
+    "G5_bosses/THORNWHEEL/frames_2x/G5_THORNWHEEL_three_quarter.png"
+  ],
+  "status": {
+    "state": "completed",
+    "animations_generated": false
+  }
+}

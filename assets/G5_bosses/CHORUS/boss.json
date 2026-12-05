@@ -1,0 +1,30 @@
+{
+  "id": "CHORUS",
+  "group": "G5",
+  "name": "The Chorus",
+  "chapter": "III",
+  "role": "The engine's accumulated incomplete echoes, speaking as one",
+  "phases": [
+    "1: Memory Storm",
+    "2: Burning Light",
+    "3: The Unfinished Gesture"
+  ],
+  "stats": {
+    "type": "puzzle boss",
+    "phases_count": 3,
+    "no_hit_route": true
+  },
+  "voice": "Overlapping voices",
+  "files": [
+    "G5_bosses/CHORUS/G5_CHORUS_ref.png",
+    "G5_bosses/CHORUS/G5_CHORUS_ref_sheet.png",
+    "G5_bosses/CHORUS/frames/G5_CHORUS_core.png",
+    "G5_bosses/CHORUS/frames/G5_CHORUS_front.png",
+    "G5_bosses/CHORUS/frames_2x/G5_CHORUS_core.png",
+    "G5_bosses/CHORUS/frames_2x/G5_CHORUS_front.png"
+  ],
+  "status": {
+    "state": "completed",
+    "animations_generated": false
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "TAVI",
+  "group": "G3",
+  "name": "Tavi",
+  "role": "Ten-year-old from Lantern Reach who chases ghosts and stows away; finds her sister Wren",
+  "stats": {
+    "combatant": false,
+    "walk_speed_tiles_per_s": 4.5
+  },
+  "props": [
+    "Chalk sticks",
+    "Toy Chakram"
+  ],
+  "animations_12fps": [
+    {
+      "state": "idle",
+      "frames": 8
+    },
+    {
+      "state": "draw_chalk",
+      "frames": 8
+    },
+    {
+      "state": "run",
+      "frames": 8
+    },
+    {
+      "state": "crate_pop",
+      "frames": 6
+    },
+    {
+      "state": "hug_wren",
+      "frames": 8
+    }
+  ],
+  "files": [
+    "G3_side_characters/TAVI/G3_TAVI_anim_strip.png",
+    "G3_side_characters/TAVI/G3_TAVI_anim_strip_sheet.png",
+    "G3_side_characters/TAVI/G3_TAVI_ref.png",
+    "G3_side_characters/TAVI/G3_TAVI_ref_sheet.png",
+    "G3_side_characters/TAVI/frames/G3_TAVI_anim_01.png",
+    "G3_side_characters/TAVI/frames/G3_TAVI_anim_02.png",
+    "G3_side_characters/TAVI/frames/G3_TAVI_anim_03.png",
+    "G3_side_characters/TAVI/frames/G3_TAVI_anim_04.png",
+    "G3_side_characters/TAVI/frames/G3_TAVI_anim_05.png",
+    "G3_side_characters/TAVI/frames/G3_TAVI_anim_06.png",
+    "G3_side_characters/TAVI/frames/G3_TAVI_anim_07.png",
+    "G3_side_characters/TAVI/frames/G3_TAVI_anim_08.png",
+    "G3_side_characters/TAVI/frames/G3_TAVI_back.png",
+    "G3_side_characters/TAVI/frames/G3_TAVI_front.png",
+    "G3_side_characters/TAVI/frames/G3_TAVI_side.png",
+    "G3_side_characters/TAVI/frames_2x/G3_TAVI_anim_01.png",
+    "G3_side_characters/TAVI/frames_2x/G3_TAVI_anim_02.png",
+    "G3_side_characters/TAVI/frames_2x/G3_TAVI_anim_03.png",
+    "G3_side_characters/TAVI/frames_2x/G3_TAVI_anim_04.png",
+    "G3_side_characters/TAVI/frames_2x/G3_TAVI_anim_05.png",
+    "G3_side_characters/TAVI/frames_2x/G3_TAVI_anim_06.png",
+    "G3_side_characters/TAVI/frames_2x/G3_TAVI_anim_07.png",
+    "G3_side_characters/TAVI/frames_2x/G3_TAVI_anim_08.png",
+    "G3_side_characters/TAVI/frames_2x/G3_TAVI_back.png",
+    "G3_side_characters/TAVI/frames_2x/G3_TAVI_front.png",
+    "G3_side_characters/TAVI/frames_2x/G3_TAVI_side.png"
+  ],
+  "status": {
+    "state": "completed",
+    "animations_generated": true,
+    "notes": "All prompts (3.4a, 3.4b) complete. Minor AI note: poses 7 and 8 face forward rather than strict right-facing side view, and pose 8 holds the toy chakram in one hand."
+  }
+}
